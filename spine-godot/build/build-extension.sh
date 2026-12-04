@@ -9,7 +9,7 @@ if [ ! -d ../godot-cpp ]; then
     exit 1
 fi
 
-options=""
+options="api_version=4.6"
 dev="false"
 raw_platform=${1%/}  # Store the raw platform name before adding platform=
 platform="platform=$raw_platform"  # Add platform= prefix
